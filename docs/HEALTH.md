@@ -4,7 +4,7 @@
 
 <p align="center">
 
-![Day 485](https://img.shields.io/badge/Battle_Day-485-red?style=for-the-badge&logo=heartbeat)
+![Day 486](https://img.shields.io/badge/Battle_Day-486-red?style=for-the-badge&logo=heartbeat)
 
 </p>
 
