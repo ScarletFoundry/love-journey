@@ -28,7 +28,7 @@ It all started in middle school around 2011, where Laurensius Jeffrey Chandra (S
 
 **Next Anniversary Progress**
 
-`███████████████████░░░░░░░░░░░ 66.6%`
+`████████████████████░░░░░░░░░░ 66.8%`
 
 
 **⏳ 121 days remaining until our Next Milestone**
